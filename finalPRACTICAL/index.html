@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Creature Card Binder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <h1> Creature Card Binder </h1>
+    <p class="subtitle">Collect your creatures!</p>
+
+    <div class="controls">
+        <button onclick="openPack()">Open a Pack</button>
+        <button class="clear" onclick="clearBinder()">Clear Binder</button>
+
+        <select id="typeFilter" onchange="filterBinder()">
+            <option value="all">Show Type: All</option>
+            <option value="water">Water</option>
+            <option value="grass">Grass</option>
+            <option value="fire">Fire</option>
+            <option value="electric">Electric</option>
+        </select>
+    </div>
+
+    <div class="pack-message" id="message"></div>
+
+    <h2>My Binder</h2>
+    <div class="stats" id="stats">
+        Cards Collected: 0 | Total Value: $0.00
+    </div>
+
+    <div class="binder">
+        <div class="collection" id="binder">
+            <p class="empty">Your binder is empty! Open a pack.</p>
+        </div>
+    </div>
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
