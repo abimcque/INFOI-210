@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokemon Battle Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Pokémon Battle Arena</h1>
+    <p>Choose your Pokémon and become the champion!</p>
+</header>
+
+<main>
+    <section id="select-screen">
+        <h2>Choose Your Pokémon</h2>
+        <p id="win-count">Wins: 0</p>
+
+        <div id="pokemon-list" class="pokemon-list">
+            <p>Loading Pokémon...</p>
+        </div>
+    </section>
+
+    <section id="battle-screen" class="hidden">
+        <h2>Battle Arena</h2>
+
+        <div class="battle-area">
+
+            <div class="pokemon-battle opponent">
+                <h3 id="opponent-name">Opponent</h3>
+                <img id="opponent-sprite" src="" alt="Opponent Pokémon">
+                <p id="opponent-hp-text">HP: 100 / 100</p>
+                <div class="hp-bar">
+                    <div id="opponent-hp-bar" class="hp-fill"></div>
+                </div>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="pokemon-battle player">
+                <h3 id="player-name">Player</h3>
+                <img id="player-sprite" src="" alt="Your Pokémon">
+                <p id="player-hp-text">HP: 100 / 100</p>
+                <div class="hp-bar">
+                    <div id="player-hp-bar" class="hp-fill"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="battle-message">
+            Choose your move!
+        </div>
+
+        <h3>Your Moves</h3>
+        <div id="move-buttons" class="move-buttons"></div>
+
+        <button id="play-again" class="hidden">
+            Play Again
+        </button>
+    </section>
+</main>
+
+<footer>
+    <p>Pokémon Battle Simulator | JavaScript Project</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

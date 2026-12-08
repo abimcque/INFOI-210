@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": 1,
+    "name": "Noivern",
+    "type": "Dragon",
+    "hp": 150,
+    "sprite": "images/noivern.svg",
+    "moves": [
+      { "name": "Air Slash", "type": "Flying", "power": 25, "accuracy": 90 },
+      { "name": "Dragon Pulse", "type": "Dragon", "power": 35, "accuracy": 85 },
+      { "name": "Flamethrower", "type": "Fire", "power": 30, "accuracy": 90 }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Charizard",
+    "type": "Fire",
+    "hp": 160,
+    "sprite": "images/charizard.svg",
+    "moves": [
+      { "name": "Air Slash", "type": "Flying", "power": 25, "accuracy": 90 },
+      { "name": "Flamethrower", "type": "Fire", "power": 35, "accuracy": 90 },
+      { "name": "Dragon Claw", "type": "Dragon", "power": 30, "accuracy": 95 }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Kadabra",
+    "type": "Psychic",
+    "hp": 130,
+    "sprite": "images/kadabra.svg",
+    "moves": [
+      { "name": "Psychic", "type": "Psychic", "power": 40, "accuracy": 85 },
+      { "name": "Shadow Ball", "type": "Ghost", "power": 30, "accuracy": 90 },
+      { "name": "Thunder Punch", "type": "Electric", "power": 25, "accuracy": 95 }
+    ]
+  }
+]
